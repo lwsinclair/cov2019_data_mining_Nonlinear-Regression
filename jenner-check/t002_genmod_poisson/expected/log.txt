@@ -1,0 +1,32 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA ag
+
+NOTE: Processing inline DATALINES (80 lines)
+
+NOTE: Read 80 rows from DATALINES.
+NOTE: Wrote ag (80 rows, 15 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC GENMOD data=ag
+
+NOTE: PROC GENMOD using R wrapper
+NOTE: 
+NOTE: Response Variable: TAGE6
+NOTE: Distribution: POISSON
+NOTE: Link Function: LOG
+NOTE: Number of Observations: 80
+NOTE:   Model fitted successfully with 40 observations
+NOTE: ODS plot written: genmod_residuals_vs_predicted.spec.json
+NOTE: ODS plot written: genmod_residual_histogram_panel.spec.json
+NOTE: ODS plot written: genmod_residuals_vs_obs_order.spec.json
+NOTE: ODS plot written: genmod_qq_plot.spec.json
+NOTE: PROC GENMOD ODS Graphics generated.
+NOTE: OUTPUT dataset 'NEW1' created with 80 observations.
+NOTE: PROC PRINT data=new1
+
+NOTE: PROC PRINT completed: 80 observations printed, 3 variables
+

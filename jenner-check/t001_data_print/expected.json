@@ -1,0 +1,21 @@
+{
+  "_captured_at": "2026-06-12T11:20:13Z",
+  "_captured_run_id": "r_019ebb8e869d7310a87b336159d4b71e",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA ag",
+    "NOTE: Read 80 rows from DATALINES.",
+    "NOTE: Wrote ag (80 rows, 15 columns).",
+    "NOTE: PROC PRINT data=ag",
+    "NOTE: PROC PRINT completed: 80 observations printed, 15 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

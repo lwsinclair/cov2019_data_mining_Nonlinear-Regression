@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_data_print",
+  "source_file": "finalproject5.sas",
+  "source_blob_sha": "f8c04249cadb39e9ca46b598daa73f60d208304f",
+  "source_commit": "cb29573fcd278f2e14882423fe1f4deb24bbab74",
+  "tier": "real_data",
+  "notes": "DATA step with inline DATALINES of Florida COVID-19 cases by age group, followed by PROC PRINT. All data is self-contained. No edits required - taken directly from finalproject5.sas."
+}

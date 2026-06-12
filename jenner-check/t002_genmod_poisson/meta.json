@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_genmod_poisson",
+  "source_file": "finalproject5.sas",
+  "source_blob_sha": "f8c04249cadb39e9ca46b598daa73f60d208304f",
+  "source_commit": "cb29573fcd278f2e14882423fe1f4deb24bbab74",
+  "tier": "real_data",
+  "notes": "PROC GENMOD Poisson regression fitting cumulative COVID-19 cases (age group 6) as a function of day. Extracted from the Poisson regression section of finalproject5.sas. Data is self-contained via inline DATALINES."
+}

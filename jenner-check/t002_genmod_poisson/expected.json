@@ -1,0 +1,22 @@
+{
+  "_captured_at": "2026-06-12T11:20:13Z",
+  "_captured_run_id": "r_019ebb8eb44f718093d54832e2366dc1",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA ag",
+    "NOTE: Read 80 rows from DATALINES.",
+    "NOTE: Wrote ag (80 rows, 15 columns).",
+    "NOTE: PROC GENMOD data=ag",
+    "NOTE: OUTPUT dataset 'NEW1' created with 80 observations.",
+    "NOTE: PROC PRINT completed: 80 observations printed, 3 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
